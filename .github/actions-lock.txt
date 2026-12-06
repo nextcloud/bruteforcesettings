@@ -4,7 +4,7 @@ f38dc60cbedf91bfe46d6d954db28185 appstore-build-publish.yml
 fa21381862065dcbff382d319d601f37 block-merge-eol.yml
 df9c3ffbea41138d5e80b1a68b14087d block-merge-freeze.yml
 dc9e7108a089533c9190ffdd31ff1aac command-compile.yml
-8793a89e00f8b56749af24bd0cf1e53c dependabot-approve-merge.yml
+9dad14cb3593202357410f219a1e1e1d dependabot-approve-merge.yml
 3edf9d51c6969c1e5ec0f76bc37cdc6e documentation.yml
 0ff0efd6f3f30dba409986cfa0855be3 fixup.yml
 82e70109fb7f75f7675daa08d4fcfb6f lint-eslint.yml
