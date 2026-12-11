@@ -20,8 +20,7 @@
     "lint": "find . -name \\*.php -not -path './vendor/*' -not -path './build/*' -print0 | xargs -0 -n1 php -l",
     "cs:check": "php-cs-fixer fix --dry-run --diff",
     "cs:fix": "php-cs-fixer fix",
-    "psalm": "psalm --no-cache --threads=$(nproc)",
-    "psalm:dev": "@psalm",
+    "psalm": "psalm --no-cache",
     "psalm:update-baseline": "psalm --threads=1 --update-baseline",
     "test:unit": "phpunit --color -c tests/phpunit.xml"
   },
