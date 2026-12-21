@@ -57,12 +57,12 @@
 */
 
 /*!
-* focus-trap 8.2.4
+* focus-trap 8.2.6
 * @license MIT, https://github.com/focus-trap/focus-trap/blob/master/LICENSE
 */
 
 /*!
-* tabbable 6.5.1
+* tabbable 6.5.3
 * @license MIT, https://github.com/focus-trap/tabbable/blob/master/LICENSE
 */
 
@@ -71,13 +71,13 @@
 /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/babel/babel/blob/main/packages/babel-helpers/LICENSE */
 
 /**
-* @vue/runtime-dom v3.5.46
+* @vue/runtime-dom v3.5.47
 * (c) 2018-present Yuxi (Evan) You and Vue contributors
 * @license MIT
 **/
 
 /**
-* @vue/shared v3.5.46
+* @vue/shared v3.5.47
 * (c) 2018-present Yuxi (Evan) You and Vue contributors
 * @license MIT
 **/
