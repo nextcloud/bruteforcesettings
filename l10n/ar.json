@@ -2,7 +2,17 @@
     "Brute-force settings" : "إعدادات كاشف هجمات القوة الكاسحة Brute-force",
     "Whitelist IPs" : "القائمة البيضاء لعناوين IP",
     "Brute-force protection is meant to protect Nextcloud servers from attempts to\nguess account passwords in various ways. Besides the obvious \"*let's try a big\nlist of commonly used passwords*\" attack, it also makes it harder to use\nslightly more sophisticated attacks via the reset password form or trying to\nfind app password tokens.\n\nIf triggered, brute-force protection makes requests coming from an IP on a\nbrute-force protected controller with the same API slower for a 24 hour period.\n\nWith this app, the admin can exempt an IP address or range from this\nprotection which can be useful for testing purposes or when there are false\npositives due to a lot of accounts on one IP address." : "تهدف3\nBrute-force protection  إلى حماية خوادم Nextcloud من محاولات\nتخمين كلمات مرور الحساب بطرق مختلفة. إلى جانب ما هو واضح \"* فلنحاول بشكل كبير\nهجوم قائمة كلمات المرور شائعة الاستخدام*\"، كما أنه يزيد من صعوبة استخدامها\nهجمات أكثر تعقيدًا قليلاً عبر نموذج إعادة تعيين كلمة المرور أو محاولة القيام بذلك\nالعثور على الرموز المميزة لكلمة مرور التطبيق.\n\nإذا تم تشغيلها، فإن حماية القوة الغاشمة تقدم طلبات قادمة من عنوان IP على ملف\nوحدة التحكم المحمية من القوة الغاشمة بنفس واجهة برمجة التطبيقات (API) أبطأ لمدة 24 ساعة.\n\nباستخدام هذا التطبيق، يمكن للمسؤول استثناء عنوان IP أو النطاق من هذا\nالحماية التي يمكن أن تكون مفيدة لأغراض الاختبار أو عندما يكون هناك خطأ\nالإيجابيات بسبب وجود الكثير من الحسابات على عنوان IP واحد.",
+    "The comment cannot exceed {max} characters." : "لا يمكن أن يتجاوز التعليق {max} حرفًا.",
+    "Leave an internal comment explaining why this IP address is allowed, for example its location, so the entry can be removed when it is no longer needed." : "اترك تعليقًا داخليًا يوضح سبب السماح لعنوان IP هذا، مثل موقعه، حتى يمكن إزالة الإدخال عندما لا تعود هناك حاجة إليه.",
+    "Your current IP address is detected as \"{remoteAddress}\". This address is currently throttled. Current delay: {delay} ms." : "تم اكتشاف عنوان IP الحالي الخاص بك على أنه \"{remoteAddress}\". هذا العنوان مُبطَّأ حاليًا. التأخير الحالي: {delay} ms.",
+    "Your current IP address is detected as \"{remoteAddress}\". This address bypasses brute-force protection." : "تم اكتشاف عنوان IP الحالي الخاص بك على أنه \"{remoteAddress}\". هذا العنوان يتجاوز الحماية من هجمات القوة الكاسحة (brute-force).",
+    "Your current IP address is detected as \"{remoteAddress}\". This address is not currently throttled." : "تم اكتشاف عنوان IP الحالي الخاص بك على أنه \"{remoteAddress}\". هذا العنوان غير مُبطَّأ حاليًا.",
+    "Failed to add the IP address to the allow list." : "تعذّرت إضافة عنوان IP إلى قائمة السماح.",
+    "Failed to save the rate limit setting." : "تعذّر حفظ إعداد تحديد المعدل.",
+    "Failed to update the allow list entry." : "تعذّر تحديث إدخال قائمة السماح.",
     "Brute-force allow list" : "قائمة السماح لحماية Brute-force",
+    "To exclude IP ranges from the brute-force protection specify them below. Note that any allowed IP can perform authentication attempts without any throttling. For security reasons, it is recommended to list as few remote addresses as possible or ideally even none at all." : "لاستثناء نطاقات IP من الحماية من هجمات القوة الكاسحة (brute-force)، حدّدها أدناه. لاحظ أن أي عنوان IP مسموح به يمكنه إجراء محاولات مصادقة دون أي إبطاء. لأسباب أمنية، يوصى بإدراج أقل عدد ممكن من العناوين البعيدة، أو بشكل مثالي عدم إدراج أي عنوان على الإطلاق.",
+    "Bypass rate limiting for allowed IPs" : "تجاوز تحديد المعدل لعناوين IP المسموح بها",
     "Add new IP address" : "إضافة عنوان IP جديد",
     "IP address" : "عنوان IP",
     "Mask" : "القناع",
@@ -12,8 +22,11 @@
     "Save" : "حفظ",
     "Delete entry for {subnet}" : "حذف مدخل لـ {subnet}.",
     "Comment cannot exceed {max} characters." : "لا يمكن أن يتجاوز التعليق {max} حرفًا.",
+    "Leave an internal comment, why this IP is allowed, e.g. the  location, so it can be revoked, when it is no longer needed." : "اترك تعليقًا داخليًا يوضح سبب السماح لعنوان IP هذا، مثل الموقع، حتى يمكن سحبه عندما لا تعود هناك حاجة إليه.",
     "Your remote address was identified as \"{remoteAddress}\" and is throttled at the moment by {delay}ms." : "تم تحديد عنوانك القَصِيّ على أنه \"{remoteAddress}\" و يتم التحكم فيه حاليًا بمقدار {delay} مللي ثانية.",
     "Your remote address was identified as \"{remoteAddress}\" and is bypassing brute-force protection." : "تمّ التعرُّف على عنونك البعيد كـ \"{remoteAddress}\" و قد تمّ تمكينه من تخطِّي حاجز \"مكافحة هجمات القوة الكاسحة\".",
-    "Your remote address was identified as \"{remoteAddress}\" and is not actively throttled at the moment." : "تم تحديد عنوانك القَصِيّ على أنه \"{remoteAddress}\" و لا يتم التحكم فيه بشكل نشط في الوقت الحالي."
+    "Your remote address was identified as \"{remoteAddress}\" and is not actively throttled at the moment." : "تم تحديد عنوانك القَصِيّ على أنه \"{remoteAddress}\" و لا يتم التحكم فيه بشكل نشط في الوقت الحالي.",
+    "There was an error adding the IP to the allow list." : "حدث خطأ أثناء إضافة عنوان IP إلى قائمة السماح.",
+    "There was an error updating the allow list entry." : "حدث خطأ أثناء تحديث إدخال قائمة السماح."
 },"pluralForm" :"nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;"
 }
