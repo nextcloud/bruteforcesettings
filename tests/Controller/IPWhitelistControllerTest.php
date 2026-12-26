@@ -14,22 +14,21 @@ namespace OCA\BruteForceSettings\Tests\Controller;
 use OCA\BruteForceSettings\AuditLog\Operation;
 use OCA\BruteForceSettings\Config;
 use OCA\BruteForceSettings\Controller\IPWhitelistController;
-use OCA\BruteForceSettings\Tests\AuditLog\AuditEventHelper;
+use OCA\BruteForceSettings\Tests\AuditLog\AuditEventExpectations;
 use OCP\AppFramework\Http;
 use OCP\AppFramework\Http\Attribute\PasswordConfirmationRequired;
 use OCP\AppFramework\Http\JSONResponse;
 use OCP\EventDispatcher\IEventDispatcher;
 use OCP\IAppConfig;
 use OCP\IRequest;
-use OCP\Log\Audit\CriticalActionPerformedEvent;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\MockObject\MockObject;
 use Test\TestCase;
 
 class IPWhitelistControllerTest extends TestCase {
+	use AuditEventExpectations;
 
 	private IAppConfig&MockObject $config;
-	private IEventDispatcher&MockObject $eventDispatcher;
 	private IPWhitelistController $controller;
 
 	public function setUp(): void {
@@ -43,19 +42,6 @@ class IPWhitelistControllerTest extends TestCase {
 			$this->config,
 			$this->eventDispatcher,
 		);
-	}
-
-	private function expectAuditEvent(Operation $operation, string $message, array $parameters): void {
-		$this->eventDispatcher->expects($this->once())
-			->method('dispatchTyped')
-			->with($this->callback(fn (CriticalActionPerformedEvent $event): bool => $event->getLogMessage() === $message
-				&& $event->getParameters() === $parameters
-				&& AuditEventHelper::hasOperation($event, $operation->value)));
-	}
-
-	private function expectNoAuditEvent(): void {
-		$this->eventDispatcher->expects($this->never())
-			->method('dispatchTyped');
 	}
 
 	public function testGetAll(): void {

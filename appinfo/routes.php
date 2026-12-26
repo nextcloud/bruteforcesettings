@@ -13,5 +13,9 @@ return [
 		[ 'name' => 'IPWhitelist#getAll', 'url' => '/ipwhitelist', 'verb' => 'GET' ],
 		[ 'name' => 'IPWhitelist#add', 'url' => '/ipwhitelist', 'verb' => 'POST' ],
 		[ 'name' => 'IPWhitelist#remove', 'url' => '/ipwhitelist/{id}', 'verb' => 'DELETE' ],
-	]
+	],
+	'ocs' => [
+		[ 'name' => 'Attempts#show', 'url' => '/api/v1/attempts', 'verb' => 'GET' ],
+		[ 'name' => 'Attempts#reset', 'url' => '/api/v1/attempts', 'verb' => 'DELETE' ],
+	],
 ];
