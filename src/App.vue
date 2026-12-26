@@ -28,6 +28,13 @@
 			{{ noteCardText }}
 		</NcNoteCard>
 
+		<NcButton @click="openAttemptsDialog">
+			<template #icon>
+				<MagnifyIcon />
+			</template>
+			{{ t('bruteforcesettings', 'Check or unblock an IP address') }}
+		</NcButton>
+
 		<!-- Whitelist -->
 		<ul class="whitelist-list">
 			<BruteForceItem
@@ -113,6 +120,7 @@
 import { showError } from '@nextcloud/dialogs/toast'
 import { loadState } from '@nextcloud/initial-state'
 import { t } from '@nextcloud/l10n'
+import { spawnDialog } from '@nextcloud/vue/functions/dialog'
 import NcButton from '@nextcloud/vue/components/NcButton'
 import NcCheckboxRadioSwitch from '@nextcloud/vue/components/NcCheckboxRadioSwitch'
 import NcInputField from '@nextcloud/vue/components/NcInputField'
@@ -121,8 +129,10 @@ import NcModal from '@nextcloud/vue/components/NcModal'
 import NcNoteCard from '@nextcloud/vue/components/NcNoteCard'
 import NcSettingsSection from '@nextcloud/vue/components/NcSettingsSection'
 import NcTextArea from '@nextcloud/vue/components/NcTextArea'
+import MagnifyIcon from 'vue-material-design-icons/Magnify.vue'
 import PencilIcon from 'vue-material-design-icons/PencilOutline.vue'
 import PlusIcon from 'vue-material-design-icons/Plus.vue'
+import AttemptsDialog from './components/AttemptsDialog.vue'
 import BruteForceItem from './components/BruteForceItem.vue'
 import {
 	addWhitelist,
@@ -143,6 +153,7 @@ export default {
 		NcCheckboxRadioSwitch,
 		NcInputField,
 		NcTextArea,
+		MagnifyIcon,
 		PencilIcon,
 		PlusIcon,
 		NcModal,
@@ -218,6 +229,10 @@ export default {
 
 	methods: {
 		t,
+		openAttemptsDialog() {
+			spawnDialog(AttemptsDialog)
+		},
+
 		async loadWhitelist() {
 			const response = await getWhitelist()
 			this.items = response.data
