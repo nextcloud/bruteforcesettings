@@ -1,6 +1,32 @@
 { "translations": {
+    "Brute-force settings" : "การตั้งค่าป้องกันการโจมตีแบบ Brute-force",
+    "Whitelist IPs" : "รายการ IP ที่อนุญาต",
+    "Brute-force protection is meant to protect Nextcloud servers from attempts to\nguess account passwords in various ways. Besides the obvious \"*let's try a big\nlist of commonly used passwords*\" attack, it also makes it harder to use\nslightly more sophisticated attacks via the reset password form or trying to\nfind app password tokens.\n\nIf triggered, brute-force protection makes requests coming from an IP on a\nbrute-force protected controller with the same API slower for a 24 hour period.\n\nWith this app, the admin can exempt an IP address or range from this\nprotection which can be useful for testing purposes or when there are false\npositives due to a lot of accounts on one IP address." : "การป้องกันการโจมตีแบบ Brute-force มีไว้เพื่อปกป้องเซิร์ฟเวอร์ Nextcloud จากความพยายาม\nเดารหัสผ่านบัญชีในรูปแบบต่าง ๆ นอกเหนือจากการโจมตีที่ชัดเจน \"*ลองใช้รายการรหัสผ่านที่ใช้บ่อยจำนวนมาก*\" แล้วยังทำให้การโจมตีที่ซับซ้อนกว่าเล็กน้อยผ่านแบบฟอร์มรีเซ็ตรหัสผ่านหรือการพยายามค้นหาโทเค็นรหัสผ่านแอปยากขึ้น\n\nหากถูกกระตุ้น การป้องกัน Brute-force จะทำให้คำขอที่มาจาก IP บนคอนโทรลเลอร์ที่ได้รับการป้องกัน Brute-force ด้วย API เดียวกันช้าลงเป็นเวลา 24 ชั่วโมง\n\nด้วยแอปนี้ ผู้ดูแลระบบสามารถยกเว้นที่อยู่ IP หรือช่วงจาก\nการป้องกันนี้ ซึ่งมีประโยชน์สำหรับการทดสอบหรือเมื่อมีผลบวกลวงเนื่องจากมีบัญชีจำนวนมากบนที่อยู่ IP เดียว",
+    "The comment cannot exceed {max} characters." : "ความคิดเห็นต้องไม่เกิน {max} ตัวอักษร",
+    "Leave an internal comment explaining why this IP address is allowed, for example its location, so the entry can be removed when it is no longer needed." : "ใส่ความคิดเห็นภายในอธิบายว่าทำไมที่อยู่ IP นี้จึงได้รับอนุญาต เช่น ตำแหน่งที่ตั้ง เพื่อให้สามารถลบรายการได้เมื่อไม่จำเป็นอีกต่อไป",
+    "Your current IP address is detected as \"{remoteAddress}\". This address is currently throttled. Current delay: {delay} ms." : "ที่อยู่ IP ปัจจุบันของคุณถูกตรวจพบเป็น \"{remoteAddress}\" ที่อยู่นี้กำลังถูกจำกัดความเร็วในขณะนี้ ความล่าช้าปัจจุบัน: {delay} มิลลิวินาที",
+    "Your current IP address is detected as \"{remoteAddress}\". This address bypasses brute-force protection." : "ที่อยู่ IP ปัจจุบันของคุณถูกตรวจพบเป็น \"{remoteAddress}\" ที่อยู่นี้ข้ามการป้องกัน Brute-force",
+    "Your current IP address is detected as \"{remoteAddress}\". This address is not currently throttled." : "ที่อยู่ IP ปัจจุบันของคุณถูกตรวจพบเป็น \"{remoteAddress}\" ที่อยู่นี้ไม่ถูกจำกัดความเร็วในขณะนี้",
+    "Failed to add the IP address to the allow list." : "ไม่สามารถเพิ่มที่อยู่ IP ไปยังรายการอนุญาตได้",
+    "Failed to save the rate limit setting." : "ไม่สามารถบันทึกการตั้งค่าการจำกัดอัตราได้",
+    "Failed to update the allow list entry." : "ไม่สามารถอัปเดตรายการในรายการอนุญาตได้",
+    "Brute-force allow list" : "รายการอนุญาต Brute-force",
+    "To exclude IP ranges from the brute-force protection specify them below. Note that any allowed IP can perform authentication attempts without any throttling. For security reasons, it is recommended to list as few remote addresses as possible or ideally even none at all." : "หากต้องการยกเว้นช่วง IP จากการป้องกัน Brute-force ให้ระบุด้านล่าง โปรดทราบว่า IP ที่ได้รับอนุญาตใด ๆ สามารถพยายามยืนยันตัวตนได้โดยไม่มีการจำกัดความเร็ว เพื่อความปลอดภัย แนะนำให้ระบุที่อยู่ระยะไกลให้น้อยที่สุดเท่าที่จะเป็นไปได้ หรือไม่ระบุเลยจะดีที่สุด",
+    "Bypass rate limiting for allowed IPs" : "ข้ามการจำกัดอัตราสำหรับ IP ที่ได้รับอนุญาต",
+    "Add new IP address" : "เพิ่มที่อยู่ IP ใหม่",
+    "IP address" : "ที่อยู่ IP",
+    "Mask" : "มาสก์",
     "Comment" : "ความคิดเห็น",
     "Add" : "เพิ่ม",
-    "Save" : "บันทึก"
+    "Edit comment for {subnet}" : "แก้ไขความคิดเห็นสำหรับ {subnet}",
+    "Save" : "บันทึก",
+    "Delete entry for {subnet}" : "ลบรายการสำหรับ {subnet}",
+    "Comment cannot exceed {max} characters." : "ความคิดเห็นต้องไม่เกิน {max} ตัวอักษร",
+    "Leave an internal comment, why this IP is allowed, e.g. the  location, so it can be revoked, when it is no longer needed." : "ใส่ความคิดเห็นภายในว่าทำไม IP นี้จึงได้รับอนุญาต เช่น ตำแหน่งที่ตั้ง เพื่อให้สามารถเพิกถอนได้เมื่อไม่จำเป็นอีกต่อไป",
+    "Your remote address was identified as \"{remoteAddress}\" and is throttled at the moment by {delay}ms." : "ที่อยู่ระยะไกลของคุณถูกระบุเป็น \"{remoteAddress}\" และกำลังถูกจำกัดความเร็วในขณะนี้เป็น {delay} มิลลิวินาที",
+    "Your remote address was identified as \"{remoteAddress}\" and is bypassing brute-force protection." : "ที่อยู่ระยะไกลของคุณถูกระบุเป็น \"{remoteAddress}\" และกำลังข้ามการป้องกัน Brute-force",
+    "Your remote address was identified as \"{remoteAddress}\" and is not actively throttled at the moment." : "ที่อยู่ระยะไกลของคุณถูกระบุเป็น \"{remoteAddress}\" และไม่ถูกจำกัดความเร็วอย่างแข็งขันในขณะนี้",
+    "There was an error adding the IP to the allow list." : "เกิดข้อผิดพลาดขณะเพิ่ม IP ไปยังรายการอนุญาต",
+    "There was an error updating the allow list entry." : "เกิดข้อผิดพลาดขณะอัปเดตรายการในรายการอนุญาต"
 },"pluralForm" :"nplurals=1; plural=0;"
 }
