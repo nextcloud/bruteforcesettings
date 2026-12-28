@@ -99,4 +99,14 @@ describe('AttemptsDialog', () => {
 		const wrapper = mount(AttemptsItem, { props: { status: { ...unblocked, attempts: 3, protectionEnabled: false } } })
 		expect(wrapper.find('button').exists()).toBe(false)
 	})
+
+	test.each([
+		[['login'], 'currently blocked for'],
+		[[], 'may be blocked'],
+	])('explains why an address cannot be unblocked if the protection is disabled (blocked actions: %j)', (blockedActions, text) => {
+		const wrapper = mount(AttemptsItem, { props: { status: { ...blocked, blockedActions, protectionEnabled: false } } })
+		expect(wrapper.text()).toContain(text)
+		expect(wrapper.text()).toContain('cannot be unblocked')
+		expect(wrapper.find('button').exists()).toBe(false)
+	})
 })
