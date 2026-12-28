@@ -3,6 +3,7 @@
  * SPDX-License-Identifier: AGPL-3.0-or-later
  */
 
+import { showError } from '@nextcloud/dialogs/toast'
 import { flushPromises, mount } from '@vue/test-utils'
 import { afterEach, describe, expect, test, vi } from 'vitest'
 import { nextTick } from 'vue'
@@ -13,6 +14,7 @@ import {
 	getWhitelist,
 } from '../../src/services/bruteforceSettingsServices.js'
 
+vi.mock('@nextcloud/dialogs/toast', () => ({ showError: vi.fn() }))
 vi.mock('../../src/services/bruteforceSettingsServices.js', () => ({
 	getWhitelist: vi.fn(),
 	addWhitelist: vi.fn(),
@@ -90,6 +92,19 @@ describe('App', () => {
 
 		expect(deleteWhitelist).toHaveBeenCalledWith(1)
 		expect(wrapper.findAll('li')).toHaveLength(0)
+	})
+
+	test('keeps the entry and shows an error if deleting fails', async () => {
+		getWhitelist.mockResolvedValue({ data: [{ id: 1, ip: '192.168.1.1', mask: '24' }] })
+		deleteWhitelist.mockRejectedValue(new Error('Wrong password'))
+
+		const wrapper = mount(App)
+		await nextTick()
+		await wrapper.find('button[title="Delete entry for 192.168.1.1/24"]').trigger('click')
+		await flushPromises()
+
+		expect(showError).toHaveBeenCalledOnce()
+		expect(wrapper.findAll('li')).toHaveLength(1)
 	})
 
 	test('suggests mask based on IP version', async () => {

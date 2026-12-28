@@ -4,10 +4,14 @@
  */
 
 import axios from '@nextcloud/axios'
-import { confirmPassword } from '@nextcloud/password-confirmation'
+import { addPasswordConfirmationInterceptors, PwdConfirmationMode } from '@nextcloud/password-confirmation'
 import { generateOcsUrl, generateUrl } from '@nextcloud/router'
 
 import '@nextcloud/password-confirmation/style.css'
+
+// Not withStrictPasswordConfirmation(): it asks /login/confirm first, which fails if the admin's own address is blocked
+addPasswordConfirmationInterceptors(axios)
+const strict = { confirmPassword: PwdConfirmationMode.Strict }
 
 /**
  * Get the current IP whitelist
@@ -25,10 +29,10 @@ export async function getWhitelist() {
  * @param {string} item.comment Comment
  */
 export async function addWhitelist(item) {
-	await confirmPassword()
 	return axios.post(
 		generateUrl('apps/bruteforcesettings/ipwhitelist'),
 		item,
+		strict,
 	)
 }
 
@@ -38,8 +42,7 @@ export async function addWhitelist(item) {
  * @param {string} id ID of the IP to delete
  */
 export async function deleteWhitelist(id) {
-	await confirmPassword()
-	return axios.delete(generateUrl(`apps/bruteforcesettings/ipwhitelist/${id}`))
+	return axios.delete(generateUrl(`apps/bruteforcesettings/ipwhitelist/${id}`), strict)
 }
 
 /**
@@ -58,7 +61,6 @@ export async function getAttempts(ip) {
  * @param {string} ip IP address
  */
 export async function resetAttempts(ip) {
-	await confirmPassword()
-	const response = await axios.delete(generateOcsUrl('apps/bruteforcesettings/api/v1/attempts'), { params: { ip } })
+	const response = await axios.delete(generateOcsUrl('apps/bruteforcesettings/api/v1/attempts'), { params: { ip }, ...strict })
 	return response.data.ocs.data
 }

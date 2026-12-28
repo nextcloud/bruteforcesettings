@@ -202,5 +202,6 @@ class IPWhitelistControllerTest extends TestCase {
 	public function testPasswordConfirmationRequired(string $method): void {
 		$attributes = (new \ReflectionMethod(IPWhitelistController::class, $method))->getAttributes(PasswordConfirmationRequired::class);
 		$this->assertCount(1, $attributes);
+		$this->assertTrue($attributes[0]->newInstance()->getStrict());
 	}
 }
