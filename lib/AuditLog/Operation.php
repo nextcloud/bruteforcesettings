@@ -17,11 +17,15 @@ namespace OCA\BruteForceSettings\AuditLog;
 enum Operation: string {
 	case AllowlistEntryAdded = 'bruteforcesettings.allowlist_entry.added';
 	case AllowlistEntryRemoved = 'bruteforcesettings.allowlist_entry.removed';
+	case AttemptsViewed = 'bruteforcesettings.attempts.viewed';
+	case AttemptsReset = 'bruteforcesettings.attempts.reset';
 
 	public function description(): string {
 		return match ($this) {
 			self::AllowlistEntryAdded => 'An IP range is added to the brute-force allowlist.',
 			self::AllowlistEntryRemoved => 'An IP range is removed from the brute-force allowlist.',
+			self::AttemptsViewed => 'The brute-force attempts of an IP address are viewed.',
+			self::AttemptsReset => 'The brute-force attempts of an IP address are reset.',
 		};
 	}
 }

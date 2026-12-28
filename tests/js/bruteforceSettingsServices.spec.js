@@ -6,7 +6,7 @@
 import axios from '@nextcloud/axios'
 import { confirmPassword } from '@nextcloud/password-confirmation'
 import { afterEach, describe, expect, test, vi } from 'vitest'
-import { addWhitelist, deleteWhitelist } from '../../src/services/bruteforceSettingsServices.js'
+import { addWhitelist, deleteWhitelist, resetAttempts } from '../../src/services/bruteforceSettingsServices.js'
 
 vi.mock('@nextcloud/axios', () => ({
 	default: {
@@ -34,6 +34,13 @@ describe('bruteforceSettingsServices', () => {
 		confirmPassword.mockRejectedValue(new Error('Cancelled'))
 
 		await expect(deleteWhitelist(1)).rejects.toThrow('Cancelled')
+		expect(axios.delete).not.toHaveBeenCalled()
+	})
+
+	test('confirms the password before resetting attempts', async () => {
+		confirmPassword.mockRejectedValue(new Error('Cancelled'))
+
+		await expect(resetAttempts('192.0.2.1')).rejects.toThrow('Cancelled')
 		expect(axios.delete).not.toHaveBeenCalled()
 	})
 
