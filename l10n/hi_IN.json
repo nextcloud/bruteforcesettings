@@ -1,5 +1,8 @@
 { "translations": {
     "Add" : "जोड़ें",
-    "Save" : "Save"
+    "Save" : "Save",
+    "Login" : "लॉगिन",
+    "Two-factor authentication" : "दो-कारक प्रमाणीकरण",
+    "Password reset" : "पासवर्ड रीसेट"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

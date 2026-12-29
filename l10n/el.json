@@ -20,6 +20,7 @@
     "Add" : "Προσθήκη",
     "Edit comment for {subnet}" : "Επεξεργασία σχολίου για {subnet}",
     "Save" : "Αποθήκευση",
+    "Password reset" : "Επαναφορά συνθηματικού",
     "Delete entry for {subnet}" : "Διαγραφή καταχώρησης για {subnet}",
     "Comment cannot exceed {max} characters." : "Το σχόλιο δεν μπορεί να υπερβαίνει τους {max} χαρακτήρες.",
     "Leave an internal comment, why this IP is allowed, e.g. the  location, so it can be revoked, when it is no longer needed." : "Αφήστε ένα εσωτερικό σχόλιο, σχετικά με το γιατί επιτρέπεται αυτή η IP, π.χ. την τοποθεσία, ώστε να μπορεί να ανακληθεί όταν δεν χρειάζεται πλέον.",

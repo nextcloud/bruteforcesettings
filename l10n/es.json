@@ -13,6 +13,7 @@
     "Add" : "Añadir",
     "Edit comment for {subnet}" : "Editar comentario de {subnet}",
     "Save" : "Guardar",
+    "Password reset" : "Restablecer contraseña",
     "Delete entry for {subnet}" : "Eliminar entrada para {subnet}",
     "Comment cannot exceed {max} characters." : "Los comentarios no pueden exceder los {max} caracteres.",
     "Leave an internal comment, why this IP is allowed, e.g. the  location, so it can be revoked, when it is no longer needed." : "Deja un comentario interno sobre por qué se permite esta IP, por ejemplo la ubicación, para que se pueda revocar cuando ya no sea necesaria.",

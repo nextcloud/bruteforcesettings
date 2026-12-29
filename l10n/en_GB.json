@@ -20,6 +20,7 @@
     "Add" : "Add",
     "Edit comment for {subnet}" : "Edit comment for {subnet}",
     "Save" : "Save",
+    "Password reset" : "Password reset",
     "Delete entry for {subnet}" : "Delete entry for {subnet}",
     "Comment cannot exceed {max} characters." : "Comment cannot exceed {max} characters.",
     "Leave an internal comment, why this IP is allowed, e.g. the  location, so it can be revoked, when it is no longer needed." : "Leave an internal comment, why this IP is allowed, e.g. the  location, so it can be revoked, when it is no longer needed.",

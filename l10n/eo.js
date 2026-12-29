@@ -5,6 +5,7 @@ OC.L10N.register(
     "Whitelist IPs" : "Blanklistigi retadresojn",
     "Comment" : "Komento",
     "Add" : "Aldoni",
-    "Save" : "Konservi"
+    "Save" : "Konservi",
+    "Password reset" : "Restarigi pasvorton"
 },
 "nplurals=2; plural=(n != 1);");
