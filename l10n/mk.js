@@ -14,6 +14,9 @@ OC.L10N.register(
     "Mask" : "Маска",
     "Comment" : "Коментар",
     "Add" : "Додади",
-    "Save" : "Сними"
+    "Save" : "Сними",
+    "Login" : "Најава",
+    "Two-factor authentication" : "Двофакторна автентикација",
+    "Password reset" : "Ресетирај лозинка"
 },
 "nplurals=2; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : 1;");

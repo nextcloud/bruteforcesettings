@@ -3,6 +3,8 @@ OC.L10N.register(
     {
     "Comment" : "Մեկնաբանել",
     "Add" : "Ավելացնել",
-    "Save" : "Պահպանել"
+    "Save" : "Պահպանել",
+    "Login" : "Մուտք",
+    "Password reset" : "Վերականգնել գաղտնաբառը"
 },
 "nplurals=2; plural=(n != 1);");

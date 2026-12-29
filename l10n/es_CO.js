@@ -4,6 +4,8 @@ OC.L10N.register(
     "Brute-force settings" : "Configuraciones de fuerza-bruta",
     "Comment" : "Comentario",
     "Add" : "Agregar",
-    "Save" : "Guardar"
+    "Save" : "Guardar",
+    "Login" : "Iniciar sesión",
+    "Password reset" : "Restablecer contraseña"
 },
 "nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;");

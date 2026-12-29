@@ -1,5 +1,6 @@
 { "translations": {
     "Comment" : "تبصره",
-    "Save" : "ساتل"
+    "Save" : "ساتل",
+    "Password reset" : "پاسورډ نوي کول"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }
