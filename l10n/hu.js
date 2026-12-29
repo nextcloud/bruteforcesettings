@@ -6,6 +6,9 @@ OC.L10N.register(
     "Comment" : "Megjegyzés",
     "Add" : "Hozzáadás",
     "Save" : "Mentés",
+    "Login" : "Bejelentkezés",
+    "Two-factor authentication" : "Kétfaktoros hitelesítés",
+    "Password reset" : "Jelszó-visszaállítás",
     "Delete entry for {subnet}" : "{subnet} bejegyzés törlése"
 },
 "nplurals=2; plural=(n != 1);");

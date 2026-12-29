@@ -4,6 +4,9 @@
     "Comment" : "Megjegyzés",
     "Add" : "Hozzáadás",
     "Save" : "Mentés",
+    "Login" : "Bejelentkezés",
+    "Two-factor authentication" : "Kétfaktoros hitelesítés",
+    "Password reset" : "Jelszó-visszaállítás",
     "Delete entry for {subnet}" : "{subnet} bejegyzés törlése"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

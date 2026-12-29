@@ -3,6 +3,8 @@ OC.L10N.register(
     {
     "Comment" : "Komentar",
     "Add" : "Dodaj",
-    "Save" : "Sačuvaj"
+    "Save" : "Sačuvaj",
+    "Login" : "Korisničko ime",
+    "Password reset" : "Resetovanje lozinke"
 },
 "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);");

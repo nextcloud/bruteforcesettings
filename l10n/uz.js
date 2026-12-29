@@ -3,6 +3,9 @@ OC.L10N.register(
     {
     "Comment" : "Izoh",
     "Add" : "Add",
-    "Save" : "Saqlash"
+    "Save" : "Saqlash",
+    "Login" : "Login",
+    "Two-factor authentication" : "Ikki faktorli autentifikatsiya",
+    "Password reset" : "Parolni tiklash"
 },
 "nplurals=1; plural=0;");

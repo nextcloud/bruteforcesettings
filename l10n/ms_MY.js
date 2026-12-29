@@ -7,6 +7,9 @@ OC.L10N.register(
     "IP address" : "Alamat IP",
     "Add" : "Tambah",
     "Save" : "Simpan",
+    "Login" : "Log masuk",
+    "Two-factor authentication" : "Pengesahan dua faktor",
+    "Password reset" : "Penetapan semula kata laluan",
     "Your remote address was identified as \"{remoteAddress}\" and is not actively throttled at the moment." : "Alamat jauh anda telah dikenalpasti sebagai \"{remoteAddress}\" dan tidak sedang disekat pada masa ini."
 },
 "nplurals=1; plural=0;");
