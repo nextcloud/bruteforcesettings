@@ -3,6 +3,8 @@ OC.L10N.register(
     {
     "Comment" : "Awennit",
     "Add" : "Rnu",
-    "Save" : "Sekles"
+    "Save" : "Sekles",
+    "Login" : "Qqen",
+    "Password reset" : "Awennez n wawal n uɛeddi"
 },
 "nplurals=2; plural=(n != 1);");

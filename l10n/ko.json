@@ -9,6 +9,10 @@
     "Add" : "추가",
     "Edit comment for {subnet}" : "{subnet}에 대한 주석 수정",
     "Save" : "저장",
+    "Check" : "검사",
+    "Login" : "로그인",
+    "Two-factor authentication" : "2단계 인증",
+    "Password reset" : "암호 재설정",
     "Delete entry for {subnet}" : "{subnet}에 대한 항목 삭제",
     "There was an error adding the IP to the allow list." : "허용 목록에 IP를 추가하는데 오류가 발생했습니다.",
     "There was an error updating the allow list entry." : "허용 목록 항목을 갱신하는데 오류가 발생했습니다."

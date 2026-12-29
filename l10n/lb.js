@@ -4,6 +4,7 @@ OC.L10N.register(
     "Mask" : "Mask",
     "Comment" : "Kommentar",
     "Add" : "Derbäimaachen",
-    "Save" : "Späicheren"
+    "Save" : "Späicheren",
+    "Login" : "Umellung"
 },
 "nplurals=2; plural=(n != 1);");

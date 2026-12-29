@@ -8,6 +8,9 @@ OC.L10N.register(
     "Mask" : "Maski",
     "Comment" : "Kommentti",
     "Add" : "Lisää",
-    "Save" : "Tallenna"
+    "Save" : "Tallenna",
+    "Login" : "Kirjaudu sisään",
+    "Two-factor authentication" : "Kaksivaiheinen tunnistautuminen",
+    "Password reset" : "Salasanan palautus"
 },
 "nplurals=2; plural=(n != 1);");

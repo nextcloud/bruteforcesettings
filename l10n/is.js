@@ -11,6 +11,9 @@ OC.L10N.register(
     "Add" : "Bæta við",
     "Edit comment for {subnet}" : "Breyta athugasemd fyrir {subnet}",
     "Save" : "Vista",
+    "Login" : "Innskráning",
+    "Two-factor authentication" : "Tveggja-þrepa auðkenning",
+    "Password reset" : "Endurstilling lykilorðs",
     "Delete entry for {subnet}" : "Eyða færslu fyrir {subnet}"
 },
 "nplurals=2; plural=(n % 10 != 1 || n % 100 == 11);");

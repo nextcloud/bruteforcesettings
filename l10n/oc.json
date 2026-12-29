@@ -1,6 +1,8 @@
 { "translations": {
     "Comment" : "Comentaris",
     "Add" : "Apondre",
-    "Save" : "Enregistrar"
+    "Save" : "Enregistrar",
+    "Two-factor authentication" : "Autentificacion dos factors",
+    "Password reset" : "Reïnicializacion de senhal"
 },"pluralForm" :"nplurals=2; plural=(n > 1);"
 }

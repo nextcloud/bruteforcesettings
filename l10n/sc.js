@@ -5,6 +5,9 @@ OC.L10N.register(
     "Whitelist IPs" : "Lista bianca de is IP",
     "Comment" : "Cummentu",
     "Add" : "Agiunghe ",
-    "Save" : "Sarva"
+    "Save" : "Sarva",
+    "Login" : "Atzessu",
+    "Two-factor authentication" : "Autenticatzione a duos fatores",
+    "Password reset" : "Riprìstinu de sa crae"
 },
 "nplurals=2; plural=(n != 1);");
