@@ -1,6 +1,8 @@
 { "translations": {
     "Comment" : "Komentariya",
     "Add" : "Əlavə etmək",
-    "Save" : "Saxla"
+    "Save" : "Saxla",
+    "Login" : "Giriş",
+    "Password reset" : "Parolun sıfırlanması"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

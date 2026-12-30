@@ -1,6 +1,7 @@
 { "translations": {
     "Comment" : "মন্তব্য",
     "Add" : "যোগ করুন",
-    "Save" : "সংরক্ষণ"
+    "Save" : "সংরক্ষণ",
+    "Login" : "প্রবেশ"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }
