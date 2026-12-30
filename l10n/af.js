@@ -3,6 +3,8 @@ OC.L10N.register(
     {
     "Comment" : "Kommentaar",
     "Add" : "Voeg by",
-    "Save" : "Stoor"
+    "Save" : "Stoor",
+    "Two-factor authentication" : "Twee-faktor-verifikasie",
+    "Password reset" : "Wagwoord herstel"
 },
 "nplurals=2; plural=(n != 1);");

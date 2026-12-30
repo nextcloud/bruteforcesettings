@@ -1,0 +1,6 @@
+{ "translations": {
+    "Save" : "Save",
+    "Login" : "Inicio de sesión",
+    "Password reset" : "Restablimiento d'a clau"
+},"pluralForm" :"nplurals=2; plural=(n != 1);"
+}
