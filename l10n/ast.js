@@ -8,6 +8,9 @@ OC.L10N.register(
     "Comment" : "Comentariu",
     "Add" : "Amestar",
     "Save" : "Guardar",
+    "Login" : "Aniciar la sesión",
+    "Two-factor authentication" : "Autenticación en dos pasos",
+    "Password reset" : "Reaniciu de la contraseña",
     "Delete entry for {subnet}" : "Desaniciar la entrada de {subnet}",
     "Your remote address was identified as \"{remoteAddress}\" and is bypassing brute-force protection." : "La to direición remota identificóse como «{remoteAddress}» y ta omitiendo la proteición escontra la fuercia bruta."
 },
