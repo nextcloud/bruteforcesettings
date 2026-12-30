@@ -1,6 +1,8 @@
 { "translations": {
     "Comment" : "Kommentaar",
     "Add" : "Voeg by",
-    "Save" : "Stoor"
+    "Save" : "Stoor",
+    "Two-factor authentication" : "Twee-faktor-verifikasie",
+    "Password reset" : "Wagwoord herstel"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }
