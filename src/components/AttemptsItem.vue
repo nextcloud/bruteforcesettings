@@ -11,6 +11,9 @@
 					{{ actionLabels[action] ?? action }}
 				</li>
 			</ul>
+			<p v-if="status.limitReached && !status.protectionEnabled">
+				{{ t('bruteforcesettings', 'Brute-force protection is disabled on this server, so this address cannot be unblocked. Any block ends on its own within 30 minutes.') }}
+			</p>
 			<p v-if="status.attempts">
 				{{ n('bruteforcesettings', '%n failed attempt in the last 12 hours.', '%n failed attempts in the last 12 hours.', status.attempts) }}
 			</p>
@@ -91,14 +94,14 @@ export default {
 			if (this.isBlocked) {
 				return t('bruteforcesettings', 'This address is currently blocked for:')
 			}
+			if (this.status.limitReached) {
+				return t('bruteforcesettings', 'This address has many recent failed attempts and may be blocked for some actions.')
+			}
 			if (!this.status.protectionEnabled) {
 				return t('bruteforcesettings', 'Brute-force protection is disabled on this server.')
 			}
 			if (this.status.bypassListed) {
 				return t('bruteforcesettings', 'This address bypasses brute-force protection.')
-			}
-			if (this.status.limitReached) {
-				return t('bruteforcesettings', 'This address has many recent failed attempts and may be blocked for some actions.')
 			}
 			return t('bruteforcesettings', 'This address is not currently blocked.')
 		},

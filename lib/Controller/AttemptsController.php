@@ -63,7 +63,7 @@ class AttemptsController extends OCSController {
 	 * @throws OCSBadRequestException
 	 * @throws OCSPreconditionFailedException
 	 */
-	#[PasswordConfirmationRequired]
+	#[PasswordConfirmationRequired(strict: true)]
 	public function reset(string $ip): DataResponse {
 		$this->validate($ip);
 

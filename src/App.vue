@@ -239,8 +239,12 @@ export default {
 		},
 
 		async deleteWhitelist(id) {
-			await deleteWhitelist(id)
-			this.items = this.items.filter((item) => item.id !== id)
+			try {
+				await deleteWhitelist(id)
+				this.items = this.items.filter((item) => item.id !== id)
+			} catch {
+				showError(t('bruteforcesettings', 'Failed to delete the allow list entry.'))
+			}
 		},
 
 		async addWhitelist() {

@@ -140,6 +140,8 @@ class AttemptsControllerTest extends TestCase {
 			$this->assertEmpty($method->getAttributes(NoAdminRequired::class));
 			$this->assertEmpty($method->getAttributes(PublicPage::class));
 		}
-		$this->assertNotEmpty((new \ReflectionMethod(AttemptsController::class, 'reset'))->getAttributes(PasswordConfirmationRequired::class));
+		$attributes = (new \ReflectionMethod(AttemptsController::class, 'reset'))->getAttributes(PasswordConfirmationRequired::class);
+		$this->assertCount(1, $attributes);
+		$this->assertTrue($attributes[0]->newInstance()->getStrict());
 	}
 }

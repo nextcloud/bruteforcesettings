@@ -66,7 +66,7 @@ class IPWhitelistController extends Controller {
 	 * @param string $comment
 	 * @return JSONResponse
 	 */
-	#[PasswordConfirmationRequired]
+	#[PasswordConfirmationRequired(strict: true)]
 	public function add(string $ip, int $mask, string $comment = ''): JSONResponse {
 		// Make IPv6 lowercase for consistency
 		$ip = strtolower($ip);
@@ -126,7 +126,7 @@ class IPWhitelistController extends Controller {
 	 * @param int $id
 	 * @return JSONResponse
 	 */
-	#[PasswordConfirmationRequired]
+	#[PasswordConfirmationRequired(strict: true)]
 	public function remove(int $id): JSONResponse {
 		$range = $this->appConfig->getValueString(Config::APPID, Config::ALLOWLIST_PREFIX . $id);
 		$this->appConfig->deleteKey(Config::APPID, Config::ALLOWLIST_PREFIX . $id);

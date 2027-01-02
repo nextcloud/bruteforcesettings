@@ -4,8 +4,7 @@
  */
 
 import axios from '@nextcloud/axios'
-import { confirmPassword } from '@nextcloud/password-confirmation'
-import { afterEach, describe, expect, test, vi } from 'vitest'
+import { describe, expect, test, vi } from 'vitest'
 import { addWhitelist, deleteWhitelist, resetAttempts } from '../../src/services/bruteforceSettingsServices.js'
 
 vi.mock('@nextcloud/axios', () => ({
@@ -15,42 +14,32 @@ vi.mock('@nextcloud/axios', () => ({
 	},
 }))
 vi.mock('@nextcloud/password-confirmation', () => ({
-	confirmPassword: vi.fn(),
+	addPasswordConfirmationInterceptors: (client) => { client.confirmsPassword = true },
+	PwdConfirmationMode: { Strict: 'strict' },
 }))
 
+// The server refuses these requests unless they carry the password
 describe('bruteforceSettingsServices', () => {
-	afterEach(() => {
-		vi.clearAllMocks()
+	const strict = expect.objectContaining({ confirmPassword: 'strict' })
+
+	test('adds the password confirmation to the requests', () => {
+		expect(axios.confirmsPassword).toBe(true)
 	})
 
-	test('confirms the password before adding an entry', async () => {
-		confirmPassword.mockRejectedValue(new Error('Cancelled'))
-
-		await expect(addWhitelist({ ip: '10.0.0.0', mask: 8 })).rejects.toThrow('Cancelled')
-		expect(axios.post).not.toHaveBeenCalled()
+	test('confirms the password when adding an entry', async () => {
+		const item = { ip: '10.0.0.0', mask: 8 }
+		await addWhitelist(item)
+		expect(axios.post).toHaveBeenLastCalledWith(expect.any(String), item, strict)
 	})
 
-	test('confirms the password before deleting an entry', async () => {
-		confirmPassword.mockRejectedValue(new Error('Cancelled'))
-
-		await expect(deleteWhitelist(1)).rejects.toThrow('Cancelled')
-		expect(axios.delete).not.toHaveBeenCalled()
-	})
-
-	test('confirms the password before resetting attempts', async () => {
-		confirmPassword.mockRejectedValue(new Error('Cancelled'))
-
-		await expect(resetAttempts('192.0.2.1')).rejects.toThrow('Cancelled')
-		expect(axios.delete).not.toHaveBeenCalled()
-	})
-
-	test('sends the request after the password is confirmed', async () => {
-		confirmPassword.mockResolvedValue()
-
-		await addWhitelist({ ip: '10.0.0.0', mask: 8 })
+	test('confirms the password when deleting an entry', async () => {
 		await deleteWhitelist(1)
+		expect(axios.delete).toHaveBeenLastCalledWith(expect.stringContaining('ipwhitelist/1'), strict)
+	})
 
-		expect(axios.post).toHaveBeenCalledOnce()
-		expect(axios.delete).toHaveBeenCalledOnce()
+	test('confirms the password when resetting attempts', async () => {
+		axios.delete.mockResolvedValue({ data: { ocs: { data: {} } } })
+		await resetAttempts('192.0.2.1')
+		expect(axios.delete).toHaveBeenLastCalledWith(expect.stringContaining('attempts'), expect.objectContaining({ params: { ip: '192.0.2.1' }, confirmPassword: 'strict' }))
 	})
 })
